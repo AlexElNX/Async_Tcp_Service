@@ -1,0 +1,14 @@
+D:\Programming\Network Programming\ClientServer\Client\bin\Debug\net9.0\Client.exe
+D:\Programming\Network Programming\ClientServer\Client\bin\Debug\net9.0\Client.deps.json
+D:\Programming\Network Programming\ClientServer\Client\bin\Debug\net9.0\Client.runtimeconfig.json
+D:\Programming\Network Programming\ClientServer\Client\bin\Debug\net9.0\Client.dll
+D:\Programming\Network Programming\ClientServer\Client\bin\Debug\net9.0\Client.pdb
+D:\Programming\Network Programming\ClientServer\Client\obj\Debug\net9.0\Client.GeneratedMSBuildEditorConfig.editorconfig
+D:\Programming\Network Programming\ClientServer\Client\obj\Debug\net9.0\Client.AssemblyInfoInputs.cache
+D:\Programming\Network Programming\ClientServer\Client\obj\Debug\net9.0\Client.AssemblyInfo.cs
+D:\Programming\Network Programming\ClientServer\Client\obj\Debug\net9.0\Client.csproj.CoreCompileInputs.cache
+D:\Programming\Network Programming\ClientServer\Client\obj\Debug\net9.0\Client.dll
+D:\Programming\Network Programming\ClientServer\Client\obj\Debug\net9.0\refint\Client.dll
+D:\Programming\Network Programming\ClientServer\Client\obj\Debug\net9.0\Client.pdb
+D:\Programming\Network Programming\ClientServer\Client\obj\Debug\net9.0\Client.genruntimeconfig.cache
+D:\Programming\Network Programming\ClientServer\Client\obj\Debug\net9.0\ref\Client.dll
